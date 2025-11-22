@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.env
+mongodata/
+dist/
+node_modules/

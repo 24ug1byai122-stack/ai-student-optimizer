@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+motor               # Async MongoDB driver
+python-dotenv       # To read .env files
+openai              # We use OpenAI client to talk to OpenRouter
+pydantic
+python-multipart
